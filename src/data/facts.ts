@@ -1,0 +1,7 @@
+export const facts = [
+  "HOY ES LUNES",
+  `EL RESULTADO DE  1 + 1 ES ${1 + 1}`,
+  "LOS GATOS SON ANIMALES DOMÉSTICOS",
+  `LA SUMA DE 2 + 2 ES ${2 + 2}`,
+  "LOS PERROS SON ANIMALES DOMÉSTICOS",
+];
